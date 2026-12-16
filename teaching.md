@@ -2,26 +2,45 @@
 layout: page
 title: Teaching
 permalink: /teaching/
-last_modified_at: 2024-09-15
+last_modified_at: 2026-12-15
 ---
 
-## MATH E-23C: Mathematics for Computation and Data Science
-**Harvard University Extension School – Spring Term 2024**  
+<p class="resume-summary">Teaching across Stanford, Penn, and UC Berkeley programs in vector calculus, artificial intelligence, and financial technology.</p>
 
-This is the second course in a challenging, semester-based sequence that follows MATH E-23A: Linear Algebra and Real Analysis I. As a student, I had the opportunity to deepen my understanding of real analysis, linear algebra, and multivariable calculus, with a focus on both theory and practical applications in data science and computation. One of the most rewarding aspects of the course was the chance to present mathematical proofs to my peers. Throughout the course, I worked on topics like vector spaces, eigenvectors, and integration techniques, applying them to real-world problems using R. This experience not only expanded my mathematical knowledge but also fueled my passion for teaching and helping others understand these concepts.
+## Teaching Appointments
 
- - **Lebesgue Integral**  
-Duration: 12:08  
-[▶️ Watch Presentation](https://youtu.be/VpwhaJxgDLY?si=KdZw6mhoFPWKDHo5)  
-This proof extends the concept of integration through the Lebesgue Integral, providing a more general approach than Riemann integration. It is particularly useful for handling limits of sequences of functions and their convergence.
+<div class="resume-entry">
+  <div class="resume-header">
+    <span class="resume-org">Stanford University</span>
+    <span class="resume-date">Autumn 2026</span>
+  </div>
+  <div class="resume-role">Teaching Assistant · CME 100: Vector Calculus for Engineers</div>
+</div>
 
- - **Projection Matrix for Subspace**  
-Duration: 10:14  
-[▶️ Watch Presentation](https://youtu.be/Nc5b3mKVGSE?si=1hsUnuA6hhtwNU53)  
-Projection matrices play a crucial role in linear algebra, especially in least squares solutions and subspace projections. This proof demonstrates the construction of a projection matrix for a given subspace, showcasing its application in linear transformations and optimization.
+<div class="resume-entry">
+  <div class="resume-header">
+    <span class="resume-org">University of Pennsylvania &amp; edX Boot Camps</span>
+    <span class="resume-date">Apr 2024 – Jan 2025</span>
+  </div>
+  <div class="resume-role">Assistant Instructor · Artificial Intelligence · Remote</div>
+</div>
 
- - **Integrability and Sum of Integrals using Darboux Sums**  
-Duration: 19:06  
-[▶️ Watch Presentation](https://youtu.be/52llJlZIFAs?si=2GszCGVtLTv6psbU)  
-Using Darboux sums, this proof establishes the integrability of functions by connecting Riemann sums with the concept of upper and lower sums. It also proves the sum of integrals, a foundational concept in real analysis and calculus.
+<div class="resume-entry">
+  <div class="resume-header">
+    <span class="resume-org">UC Berkeley &amp; edX Boot Camps</span>
+    <span class="resume-date">Sep 2021 – May 2023</span>
+  </div>
+  <div class="resume-role">Assistant Instructor · Financial Technology · Berkeley, CA</div>
+</div>
 
+---
+
+## Talks & Presentations
+
+Proof presentations from MATH E-23C: Mathematics for Computation and Data Science (Harvard Extension School, Spring 2024).
+
+<ul class="talk-list">
+  <li><strong>Lebesgue Integral</strong> <span class="talk-duration">· 12:08</span> · <a href="https://youtu.be/VpwhaJxgDLY?si=KdZw6mhoFPWKDHo5">▶️ Watch</a></li>
+  <li><strong>Projection Matrix for Subspace</strong> <span class="talk-duration">· 10:14</span> · <a href="https://youtu.be/Nc5b3mKVGSE?si=1hsUnuA6hhtwNU53">▶️ Watch</a></li>
+  <li><strong>Integrability and Sum of Integrals using Darboux Sums</strong> <span class="talk-duration">· 19:06</span> · <a href="https://youtu.be/52llJlZIFAs?si=2GszCGVtLTv6psbU">▶️ Watch</a></li>
+</ul>

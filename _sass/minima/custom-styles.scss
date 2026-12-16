@@ -2,3 +2,50 @@
 // (Use `_sass/minima/custom-variables.scss` to override variable defaults)
 
 
+
+// Resume-style entries: institution + date on one line, role underneath.
+.resume-summary {
+  font-size: 1.05em;
+  margin-bottom: 1.5em;
+}
+
+.resume-entry {
+  margin-bottom: 1.25em;
+
+  .resume-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1em;
+  }
+
+  .resume-org {
+    font-weight: 700;
+    font-size: 1.1em;
+  }
+
+  .resume-date {
+    white-space: nowrap;
+    opacity: 0.7;
+  }
+
+  .resume-role {
+    font-style: italic;
+  }
+
+  @include media-query($on-palm) {
+    .resume-header {
+      flex-direction: column;
+      gap: 0;
+    }
+  }
+}
+
+.talk-list {
+  list-style: none;
+  margin-left: 0;
+
+  li { margin-bottom: 0.35em; }
+
+  .talk-duration { opacity: 0.7; }
+}

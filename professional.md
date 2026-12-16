@@ -9,7 +9,7 @@ last_modified_at: 2024-09-15
 
 #### Assistant Instructor, Artificial Intelligence  
 **University of Pennsylvania & edX Boot Camps** — Remote  
-*April 2024 – Present*
+*April 2024 – January 2025*
 
 #### Senior Data Scientist  
 **JPMorgan Chase** — San Francisco, CA  
