@@ -11,6 +11,7 @@
 
 .resume-entry {
   margin-bottom: 1.25em;
+  max-width: 760px; // keep dates near the text on wide screens
 
   .resume-header {
     display: flex;
