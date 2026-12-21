@@ -7,7 +7,7 @@ last_modified_at: 2024-09-16
 
 (*Spoiler: It’s not as complex as you think* 😉)
 
-With over 5 years of experience in finance, I’ve arrived at a pretty clear (and yes, optimal for most people) conclusion about the best investment strategy. Many folks have asked me how they should invest, and this is the advice I have to offer. Ready? Here it is:
+With over 5 years of experience in finance, I’ve arrived at a pretty clear conclusion about the best investment strategy for most people. Many folks have asked me how they should invest, and this is the advice I have to offer. Ready? Here it is:
 
 <div class="spoiler">
   <button onclick="toggleSpoiler()">Click to Reveal Jimmy's Investment Strategy 💼📈</button>

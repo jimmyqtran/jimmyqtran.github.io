@@ -7,15 +7,17 @@
 #
 layout: home
 image: /assets/img/logo.png
-last_modified_at: 2024-09-16
+last_modified_at: 2026-12-20
 ---
 
 <img src="{{ site.logo }}" alt="Logo" style="width: 50%;">
 
-I’ve been on a mission to apply machine learning and data science to fintech. I build intelligent systems that solve complex problems and make intricate ideas accessible and impactful. 
+My name is Jimmy Tran. I'm a first-year masters student in [Computational and Mathematical Engineering](https://icme.stanford.edu/) at Stanford University. 
 
-I’ll be studying full-time at Stanford University this September 2026. There, I'll be completing the M.S. program in Computational and Mathematical Engineering (MCF Track).
+I'm broadly interested in optimization theory and systematic tail risk in finance.
 
-As a proud first-generation 🌱, low-income (FLI) college graduate, my story is deeply rooted in resilience and aspiration. Over 30 years ago, my parents fled Vietnam 🇻🇳 as war refugees, seeking a new beginning in the United States. The courage they’ve shown on their journey continues to inspire me to push boundaries and strive for excellence in all that I do.
+Before Stanford, I spent nearly five years building statistical and machine learning models in banking, first at First Republic Bank and then at JPMorgan Chase. I earned my bachelor's degree at UC Berkeley.
+
+I'm also a proud first-generation 🌱, low-income (FLI) college graduate. Over 30 years ago, my parents fled Vietnam 🇻🇳 as war refugees, seeking a new beginning in the United States. The courage they’ve shown on their journey continues to inspire me to push boundaries and strive for excellence in all that I do.
 
 When I’m not working on algorithms or teaching, you can find me exploring the rich world of espresso ☕. My favorite spot for coffee beans is [Andytown Coffee Roasters](https://www.andytownsf.com/). Also love powerlifting 🏋️‍♂️ and playing catch ⚾.
