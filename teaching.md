@@ -14,7 +14,7 @@ last_modified_at: 2026-12-15
     <span class="resume-org">Stanford University</span>
     <span class="resume-date">Autumn 2026</span>
   </div>
-  <div class="resume-role">Teaching Assistant · CME 100: Vector Calculus for Engineers</div>
+  <div class="resume-role">Course Assistant · CME 100: Vector Calculus for Engineers</div>
 </div>
 
 <div class="resume-entry">
