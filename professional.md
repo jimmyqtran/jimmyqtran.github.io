@@ -7,18 +7,13 @@ last_modified_at: 2024-09-15
 
 ## Work Experience
 
-#### Assistant Instructor, Artificial Intelligence  
-**University of Pennsylvania & edX Boot Camps** — Remote  
-*April 2024 – January 2025*
-
-#### Senior Data Scientist  
+#### Quantitative Research Associate  
 **JPMorgan Chase** — San Francisco, CA  
 *July 2023 – April 2024*
 
 #### Senior Quantitative Analyst, Statistical Modeling
 **First Republic Bank** — San Francisco, CA  
 *September 2022 – June 2023*
-
 
 #### Quantitative Analyst, Statistical Modeling
 **First Republic Bank** — San Francisco, CA  
