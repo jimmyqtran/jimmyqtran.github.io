@@ -1,7 +1,59 @@
 // Placeholder to allow defining custom styles that override everything else.
 // (Use `_sass/minima/custom-variables.scss` to override variable defaults)
 
+@use "minima/skins/auto" as *;
+@use "minima/custom-variables" as *;
 
+// "Click to Reveal" spoiler on the Investing page, styled like minima's
+// bordered social links and blockquotes.
+.spoiler {
+  margin-bottom: $spacing-unit * .5;
+
+  button {
+    font: inherit;
+    font-weight: 600;
+    color: $link-base-color;
+    background-color: transparent;
+    padding: 10px 16px;
+    border: 1px solid $link-base-color;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+
+    // Disclosure arrow; turns to point down while the content is open.
+    &::before {
+      content: "▸";
+      display: inline-block;
+      margin-right: 8px;
+      transition: transform 0.15s ease;
+    }
+
+    &:hover {
+      color: $background-color;
+      background-color: $link-base-color;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $link-base-color;
+      outline-offset: 2px;
+    }
+  }
+
+  &:has(#secret[style*="block"]) button::before {
+    transform: rotate(90deg);
+  }
+
+  // The revealed content.
+  #secret {
+    margin-top: $spacing-unit * .5;
+    border-left: 4px solid $border-color-01;
+    padding-left: $spacing-unit * .5;
+
+    > :last-child {
+      margin-bottom: 0;
+    }
+  }
+}
 
 // Resume-style entries: "Institution · Date" on one line, role underneath.
 .resume-summary {

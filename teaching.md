@@ -5,8 +5,6 @@ permalink: /teaching/
 last_modified_at: 2026-12-15
 ---
 
-<p class="resume-summary">Teaching across Stanford, Penn, and UC Berkeley programs in vector calculus, artificial intelligence, and financial technology.</p>
-
 ## Teaching Appointments
 
 <div class="resume-entry">
