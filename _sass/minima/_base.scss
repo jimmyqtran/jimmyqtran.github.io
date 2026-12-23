@@ -307,7 +307,9 @@ table {
 #contact input[type="text"], /* for the name field */
 #contact input[type="email"], 
 #contact textarea {
+  box-sizing: border-box; /* keep padding/border inside the 100% width */
   width: 100%;
+  font-size: 16px; /* below 16px, iOS Safari zooms in when a field is tapped */
   padding: 10px;
   margin-bottom: 1em;
   border: 1px solid #ccc;
