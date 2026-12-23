@@ -1,5 +1,5 @@
 title: Jimmy Q. Tran
-tagline: Machine Learning, UC Berkeley '18
+description: Machine Learning, UC Berkeley ’18
 author:
   name: Jimmy Tran
   # email: jimmytran 
@@ -8,15 +8,20 @@ author:
 # If you want to omit the line-break after the end of text, use `>-` instead.
 
 # Build settings
+# The site is built by .github/workflows/pages.yml with the Gemfile in this repo.
+# The theme's layouts, includes and styles live in this repo, so no theme or
+# remote_theme setting is needed.
 
-# If you clone the Minima repo and build locally, use this setting.
-# theme: minima
-
-# As of November 2023, GitHub Pages still uses Minima 2.5.1 (https://pages.github.com/versions/). 
-# If you want to use the latest Minima version on GitHub Pages, use the following setting and 
-# add a line comment on "theme: minima" above.
-# remote_theme: jekyll/minima
-remote_theme: jimmyqtran/jimmyqtran.github.io
+# Repo files that shouldn't be published as part of the site.
+# (Gemfile, Gemfile.lock, node_modules and vendor are excluded by Jekyll by default.)
+exclude:
+  - README.md
+  - CODE_OF_CONDUCT.md
+  - LICENSE.txt
+  - minima.gemspec
+  - screenshot.png
+  - readme_banner.svg
+  - script/
 
 # Theme-specific settings
 
@@ -39,9 +44,6 @@ minima:
   # classic	           Default, light color scheme.
   # dark	             Dark variant of the classic skin.
   # auto	             Adaptive skin based on the default classic and dark skins.
-  # solarized-light	   Light variant of solarized color scheme.
-  # solarized-dark	   Dark variant of solarized color scheme.
-  # solarized	         Adaptive skin for solarized color scheme skins.
   skin: classic
   
   # Minima date format.
