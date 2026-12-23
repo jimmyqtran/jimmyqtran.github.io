@@ -1,3 +1,6 @@
+@use "minima/skins/auto" as *;
+@use "minima/custom-variables" as *;
+
 html {
   font-size: $base-font-size;
 }

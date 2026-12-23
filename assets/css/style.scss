@@ -1,7 +1,9 @@
 ---
 # Only the main Sass file needs front matter (the dashes are enough)
 ---
-
-@import
-  "minima/skins/{{ site.minima.skin | default: 'classic' }}",
-  "minima/initialize";
+{%- assign skin = site.minima.skin | default: 'classic' %}
+// Supported skins: classic (light), dark, and auto (follows the visitor's system setting).
+@use "minima/initialize" with (
+  $color-scheme-auto: {% if skin == 'auto' %}true{% else %}false{% endif %},
+  $color-scheme-dark: {% if skin == 'dark' %}true{% else %}false{% endif %}
+);

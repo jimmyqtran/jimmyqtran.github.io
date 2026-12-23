@@ -1,2 +1,5 @@
-// Placeholder to allow overriding predefined variables smoothly.
-$content-width: 1200px;
+// Hook to override the predefined variables in `_sass/minima/_settings.scss`.
+// Add any overrides to the `with (...)` list below.
+@forward "minima/settings" with (
+  $content-width: 1200px
+);

@@ -1,3 +1,7 @@
+@use "minima/skins/auto" as *;
+@use "minima/custom-variables" as *;
+@use "minima/base"; // so `.pagination { @extend .social-media-list }` reaches base's hover rule
+
 /**
  * Site header
  */
